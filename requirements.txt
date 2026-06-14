@@ -1,0 +1,8 @@
+deepface
+opencv-python
+numpy
+Pillow
+cvzone
+mediapipe
+tensorflow
+retina-face
