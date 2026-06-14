@@ -155,15 +155,36 @@ If the emoji font is unavailable on the machine, the project falls back to norma
 
 ---
 
-## 8) Included Visual Assets
 
-The folder `assets/images/` contains project images that can be used for:
-- GitHub repository screenshots
-- portfolio pages
-- PDF reports
-- presentation slides
 
 ---
+
+## 8) Project Image Gallery
+
+The repository includes ready-to-use English explanatory images inside:
+
+```text
+assets/images/
+```
+
+Main visual files:
+- `project_overview_infographic.png`
+- `age_detection_infographic.png`
+- `emotion_text_module_infographic.png`
+- `emotion_emoji_module_infographic.png`
+- `gesture_calculator_infographic.png`
+- `deepface_project_dashboard.png`
+- `age_detection_module.png`
+- `emotion_analysis_with_text.png`
+- `emotion_analysis_with_emoji.png`
+- `gesture_calculator_module.png`
+
+These images can be used in:
+- GitHub README screenshots
+- portfolio pages
+- PDF reports
+- LinkedIn posts
+- presentation slides
 
 ## 9) Original Files Included
 
