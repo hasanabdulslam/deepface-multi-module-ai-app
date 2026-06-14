@@ -15,7 +15,27 @@ This version is reorganized into a cleaner, more professional project structure 
 - explain during interviews or project reviews
 
 ---
+## Visual Preview
 
+<p align="center">
+  <img src="assets/images/project_overview_infographic.png" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/images/age_detection_infographic.png" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/images/emotion_text_module_infographic.png" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/images/emotion_emoji_module_infographic.png" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/images/gesture_calculator_infographic.png" width="800">
+</p>
 ## 1) Project Idea
 
 This project brings together multiple AI-powered modules inside one application instead of keeping them as unrelated scripts.
